@@ -41,7 +41,7 @@ public class Q1 {
             temp = temp.next;
         }
         System.out.println();
-        
+
         temp = tail;
         while (temp != null) {
             System.out.print(temp.data + " ");
@@ -50,3 +50,6 @@ public class Q1 {
         System.out.println();
     }
 }
+
+
+
